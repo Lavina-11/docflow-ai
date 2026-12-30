@@ -1,0 +1,25 @@
+{
+    "scenario": "combined_mismatch",
+    "po_number": "PO-504",
+    "grn_number": "GRN-804",
+    "invoice_number": "INV-304",
+    "supplier": "Bharat Chemicals Ltd.",
+    "buyer": "ABC Chemical Industries",
+    "product": "Sodium Hydroxide",
+    "unit": "kg",
+    "currency": "INR",
+    "ordered": 1000,
+    "accepted": 950,
+    "billed": 1000,
+    "po_price": 45,
+    "invoice_price": 48,
+    "invoice_total": 48000,
+    "expected_issues": [
+        "QUANTITY_MISMATCH",
+        "PRICE_MISMATCH"
+    ],
+    "po_total": 45000,
+    "invoice_line_amount": 48000,
+    "expected_payable": 42750,
+    "expected_status": "REVIEW_REQUIRED"
+}

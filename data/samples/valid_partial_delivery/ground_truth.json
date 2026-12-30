@@ -1,0 +1,22 @@
+{
+    "scenario": "valid_partial_delivery",
+    "po_number": "PO-506",
+    "grn_number": "GRN-806",
+    "invoice_number": "INV-306",
+    "supplier": "Bharat Chemicals Ltd.",
+    "buyer": "ABC Chemical Industries",
+    "product": "Sodium Hydroxide",
+    "unit": "kg",
+    "currency": "INR",
+    "ordered": 1000,
+    "accepted": 950,
+    "billed": 950,
+    "po_price": 45,
+    "invoice_price": 45,
+    "invoice_total": 42750,
+    "expected_issues": [],
+    "po_total": 45000,
+    "invoice_line_amount": 42750,
+    "expected_payable": 42750,
+    "expected_status": "MATCHED"
+}
