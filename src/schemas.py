@@ -115,3 +115,11 @@ class ReconciliationResult(BaseModel):
     issues: list[ReconciliationIssue] = Field(
         default_factory=list
     )
+
+class WorkflowResult(BaseModel):
+
+    reconciliation: ReconciliationResult
+
+    explanation: str
+
+    explanation_generated_by_llm: bool
